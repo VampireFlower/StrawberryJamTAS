@@ -1,4 +1,4 @@
-RecordCount: 18593
+RecordCount: 18767
 
 console load StrawberryJam2021/5-Grandmaster/Ecl1psed
    1
@@ -96,7 +96,9 @@ EndStunPause
   12,J,G
    3,K,G
    1
-  24,J,G
+   1,J,G
+   4,J
+  19,J,G
    3,L,G
    2,G
    1,L,G
@@ -113,28 +115,26 @@ EndStunPause
   23,L,U,J,G
   19,U,J,G
    1,R,J
-   3,L,J
-   3
+   6,L,J
   15,R,U,X
-   5,R
-   2
+   6,R
   10,R,C
-  21,R,U,G
-  10,R,D,G
-  10,R,U,G
-   2,U,G
-   8,D,G
+  30,R,D,G
+   1,D,G
+  11,R,U,G
+   4,R,D,G
+   3,D,G
+   2,G
    1,D
   15,L,U,X
   17,R
    1,R,J,G
    8,R
    5
-Repeat,29
+Repeat,28
    1,D
    1
 EndRepeat
-   1
    4,J
    4,L,J
    2,L
@@ -258,7 +258,7 @@ EndRepeat
    1
   72,O
 #Spinner cycle [a-04]
-   0
+   1
 #
    6,R,Z
    1,R,J
@@ -797,4 +797,4 @@ EndStunPause
   16,U,X
  135
 
-ChapterTime: 1:08.187(4011)
+ChapterTime: 1:08.136(4008)
