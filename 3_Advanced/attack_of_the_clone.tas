@@ -1,4 +1,4 @@
-RecordCount: 8602
+RecordCount: 8776
 
 console load StrawberryJam2021/3-Advanced/pugroy
    1
@@ -507,19 +507,23 @@ console load StrawberryJam2021/3-Advanced/pugroy
    5,R,J
    6,R
   15,R,D,X
-   6,R,J
+   1,R,J
+   5,R
   40
 
 #lvl_BR-Outro
-   6,R,J
-  10,R,D,X
-   6,R,J,G
-  13,R
+   9,R
+   2,R,J
+   5,R,D,X
+   7,R,J,G
+   5,R
+   2,R,J
+   6,R
    7,R,J
   15,R,D,X
-   4,R
+   3,R
    1,R,J
-  15,R,D,X
+  14,R,D,X
  135
 
-ChapterTime: 1:03.682(3746)
+ChapterTime: 1:03.665(3745)
