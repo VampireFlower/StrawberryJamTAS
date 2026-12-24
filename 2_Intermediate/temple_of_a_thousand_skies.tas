@@ -1,4 +1,4 @@
-RecordCount: 9629
+RecordCount: 9795
 
 console load StrawberryJam2021/2-Intermediate/Ice
    1
@@ -7,7 +7,7 @@ console load StrawberryJam2021/2-Intermediate/Ice
  190
 
 #Spinner cycle [b-03]
-   1
+   0
 
 #lvl_a-01
    4,R,Z
@@ -80,23 +80,21 @@ console load StrawberryJam2021/2-Intermediate/Ice
    2,L
    1,R,J
   16,R,U,G
-   3,R
-   9,U,X
-   8,J
+  10,R,J,G
+  12,U,Z
   40
 
 #lvl_a-04
-   7,L
-   2
-   2,L
-   9,U,X
-   6,R,J
-  11,R
-   6,R,Z
-   1,R,J
+  15,J
+   9,R,U,X
+   3,R,J,G
    7,R
+   5,R,Z
    1,R,J
-   1,R
+   6,R
+   1,R,J
+   1,R,K
+   1
   15,R,Z
    5,R
    4,R,Z
@@ -934,4 +932,4 @@ EndStunPause
   15,U,X
  135
 
-ChapterTime: 1:54.376(6728)
+ChapterTime: 1:54.325(6725)
